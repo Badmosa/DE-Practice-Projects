@@ -171,3 +171,5 @@ with sqlite3.connect("test_database.db") as connection:
 
     for row in cursor.fetchall():
         print(row)
+
+

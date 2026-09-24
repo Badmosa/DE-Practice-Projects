@@ -1,3 +1,4 @@
+-- SQLBook: Code
 
 SELECT *
 FROM Zacrac_Student
@@ -509,3 +510,5 @@ UPDATE employees
 SET department = 'Data'
 WHERE employee_id = 3
 
+
+-- SQLBook: Code
