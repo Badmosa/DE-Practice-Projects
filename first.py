@@ -47,7 +47,7 @@ def divide(num1, num2):
         print("num2 must not be 0")
 
 
-number = input("enter a string")
+text = input("enter a string")
 try:
     n = int(input("enter an intiger: "))
     print(f"The character at index {n} is:{text[n]}")
@@ -93,7 +93,7 @@ first_number = 0
 second_number = 10_000
 
 for i in range(second_number):
-    if poll() == 1 + 1
+    if poll() == 1 + 1:
         print()
     else:
         print()
@@ -109,32 +109,32 @@ num_of_time_A_wins = 0
 num_of_time_B_wins = 0
 num_of_trials = 10_000
 
-for trial in range(1, num_of_trials):
+for trial in range(num_of_trials):
     candidate_A_vote = 0
     candidate_B_vote = 0
 
-if  random() < 90:
-    candidate_A_vote = candidate_A_vote + 1
-else:
-    candidate_B_vote = candidate_B_vote + 1
+    if random() < 0.90:
+        candidate_A_vote = candidate_A_vote + 1
+    else:
+        candidate_B_vote = candidate_B_vote + 1
 
-if random() < 70:
-    candidate_A_vote = candidate_A_vote + 1
-else:
-    candidate_B_vote = candidate_B_vote + 1
+    if random() < 0.70:
+        candidate_A_vote = candidate_A_vote + 1
+    else:
+        candidate_B_vote = candidate_B_vote + 1
 
-if random() < 50:
-    candidate_A_vote = candidate_A_vote + 1
-else:
-    candidate_B_vote = candidate_B_vote + 1
+    if random() < 0.50:
+        candidate_A_vote = candidate_A_vote + 1
+    else:
+        candidate_B_vote = candidate_B_vote + 1
 
-if candidate_A_vote > candidate_B_vote:
-    num_of_time_A_wins = num_of_time_A_wins + 1
-else:
-    num_of_time_B_wins = num_of_time_B_wins + 1
+    if candidate_A_vote > candidate_B_vote:
+        num_of_time_A_wins = num_of_time_A_wins + 1
+    else:
+        num_of_time_B_wins = num_of_time_B_wins + 1
 
-print(f"probability that candidate A win: {num_of_time_A_wins / num_of_time_B_wins}")
-print(f"probability that candidate B win: {num_of_time_B_wins / num_of_time_A_wins}")
+print(f"probability that candidate A win: {num_of_time_A_wins / num_of_trials}")
+print(f"probability that candidate B win: {num_of_time_B_wins / num_of_trials}")
 
 
 #
